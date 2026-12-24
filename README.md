@@ -206,6 +206,12 @@ Check out the themes available in the official [eza-themes](https://github.com/e
 An example theme file is available in `docs/theme.yml`, and needs to either be placed in a directory specified by the 
 environment variable `EZA_CONFIG_DIR`, or will looked for by default in `$XDG_CONFIG_HOME/eza`.
 
+For optional terminal-aware themes, place `theme-dark.yml` and `theme-light.yml`
+alongside the existing `theme.yml`, then set `EZA_THEME_MODE=auto`.
+Set `EZA_THEME_MODE=dark` or `light` to select one explicitly; unset it to
+keep the existing single-theme behavior. Automatic detection is best-effort
+and falls back to the existing theme without querying redirected output.
+
 Full details are available on the [man page](https://github.com/eza-community/eza/tree/main/man/eza_colors-explanation.5.md) and an example theme file is included [here](https://github.com/eza-community/eza/tree/main/docs/theme.yml)
 
 </details>

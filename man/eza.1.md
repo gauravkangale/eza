@@ -388,6 +388,20 @@ Specifies the separator to use when file names are piped from stdin. Defaults to
 
 Specifies the directory where eza will look for its configuration and theme files. Defaults to `$XDG_CONFIG_HOME/eza` or `$HOME/.config/eza` if `XDG_CONFIG_HOME` is not set.
 
+## `EZA_THEME_MODE`
+
+Selects an optional theme file in the configuration directory: `dark` uses
+`theme-dark.yml` and `light` uses `theme-light.yml`. Both accept the
+`.yaml` extension as well. Setting `auto` opts into detecting the terminal's
+actual palette with a bounded query; detection only runs when both stdin and
+stdout are terminals, colors are enabled, and at least one alternative theme
+exists. Explicit light or dark selection does not query the terminal.
+
+If unset, unrecognized, or detection fails, the existing `theme.yml` or
+`theme.yaml` is used. Missing mode-specific files also fall back to that
+theme. Redirected output and `--stdin` do not query the terminal.
+`LS_COLORS` and `EZA_COLORS` retain their existing precedence.
+
 EXIT STATUSES
 =============
 

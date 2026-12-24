@@ -104,6 +104,7 @@ phf = { version = "0.13.1", features = ["macros"] }
 plist = { version = "1.7.0", default-features = false }
 uutils_term_grid = "0.7.0"
 terminal_size = "0.4.2"
+terminal-colorsaurus = "1.0.3"
 timeago = { version = "0.6.0", default-features = false }
 unicode-width = "0.2"
 ansi-width = "0.1.0"
